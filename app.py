@@ -13,7 +13,7 @@ DEFAULTS = {"auto": 1, "soil_min": 35, "pump_seconds": 5, "pump_cooldown": 60,
             "pump_ml_s": 20,   # placeholder: the listed 66.7 ml/s is without load, measure it with the cup test
             "pump_watts": 4.2, "fan_watts": 2.4,      # from the product labels (QR30E pump, 12 V 92 mm fan)
             "heater_watts": 23,                        # PTC heater: about 1.9 A at 12 V from a buyer review, still to be measured
-            "light_watts": 40,                         # about 20 W per 1 m LED bar, two bars assumed (use 20 for one bar)
+            "light_watts": 24,                         # 1 bar 24W
 
             "maintenance": 0, "maintenance_minutes": 15, "maintenance_start": 0,   # maintenance mode (0 minutes = no timeout)
             "values_measured": 0}   # set to 1 once pump_ml_s and the watts are real, measured values
